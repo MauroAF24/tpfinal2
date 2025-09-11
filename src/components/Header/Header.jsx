@@ -16,8 +16,11 @@ const Header = ({text}) => {
                 <p className='texto mt-5 mr-24 text-gray-500'>We've spent the last <span className='font-semibold'>5 years </span> helping over <span className='font-semibold'>25,00000 </span>
                             <hr className='border-none' />teams just like yourself create and sustain 
                             <hr className='border-none' />successful online support.</p>
-            <div className='flex items-center gap-30 mt-5 w-113'>
-                <a href="" className='bg-[#00725c] border-2 border-[#34726a] text-white font-bold py-3 rounded-4 px-8 mr-5'>Donate Now</a>
+            <div className='flex items-center gap-5 mt-5 w-113'>
+                <a href="" className='bg-[#00725c] border-2 border-[#34726a] text-white font-bold py-3 rounded-7 px-8 mr-5 hover:scale-105 shadow-[-6px_6px_0px_#f0e3c7] transition 
+                duration-700 ease-in-out transform'>Donate Now</a>
+
+                <div><img src=""alt="" className='bg-[#f8f4e8]' /></div>
                 
                 <div className="spinning-text-wrapper ">
                     <div className="spinning-text">
@@ -32,23 +35,26 @@ const Header = ({text}) => {
                         
                     
                     </div>
-                    <a href="https://www.youtube.com/watch?v=SxcnmmoioN8">
+                    <a href="" >
                         <i class="bi bi-play-fill ml-1 text-2xl"></i>
                     </a>
                 </div>
             </div>
 
             <div className='mt-10 px-23 redes'>
-                <ul className='flex justify-around mt-10 gap-14'>
-                    <li><a href="">YouTube</a></li>
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
+                <ul className='flex justify-around mt-10 gap-14 '>
+                    <li className='hover:bg-[#e6d3a8] px-3 py-1 rounded transition 
+                        duration-700 ease-in-out transform'><a href="">YouTube</a></li>
+                    <li className='py-1'><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
                         <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
                         </svg></li>
-                    <li><a href="">Facebook</a></li>
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
+                    <li className='hover:bg-[#e6d3a8] px-3 py-1 rounded transition 
+                        duration-700 ease-in-out transform'><a href="">Facebook</a></li>
+                    <li className='py-1'><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
                         <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
                         </svg></li>
-                    <li><a href="">Instagram</a></li>
+                    <li className='hover:bg-[#e6d3a8] px-3 py-1 rounded transition 
+                        duration-700 ease-in-out transform'><a href="">Instagram</a></li>
                 </ul>
             </div>
 
@@ -57,18 +63,21 @@ const Header = ({text}) => {
         <div className="bg-[#ffd75c] w-165 h-170">
             <div className='redes'>
                 <ul className='flex justify-center mt-10 gap-10'>
-                    <li><a href="">About Us</a></li>
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
+                    <li className="hover:bg-[#ffcc00] px-3 py-1 rounded transition 
+                        duration-700 ease-in-out transform"><a href="">About Us</a></li>
+                    <li className=""><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
                         <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
                         </svg></li>
-                    <li><a href="">Campaing</a></li>
-                    <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
+                    <li className="hover:bg-[#ffcc00] px-3 py-1 rounded transition 
+                        duration-700 ease-in-out transform"><a href="">Campaing</a></li>
+                    <li className=""><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-dot mt-1" viewBox="0 0 16 16">
                         <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
                         </svg></li>
-                    <li><a href="">Contact Us</a></li>
+                    <li className="hover:bg-[#ffcc00] px-3 py-1 rounded transition 
+                        duration-700 ease-in-out transform"><a href="">Contact Us</a></li>
                 </ul>
             </div>
-            <img src="img/imagenHero.jpg" alt=""  className='mt-11 w-115 object-cover'/>
+            <img src="img/imagenHero.jpg" alt=""  className='mt-11 w-114 object-cover'/>
         </div>
         
     </header>

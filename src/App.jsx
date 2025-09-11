@@ -2,6 +2,10 @@
 import './App.css'
 import {Header} from './components/Header/Header'
 import 'bootstrap-icons/font/bootstrap-icons.css';
+import { Main_Seccion1 } from './components/Main_Seccion1/Main_Seccion1';
+import { Main_Seccion2 } from './components/Main_Seccion2/Main_Seccion2';
+import { Main_Seccion3 } from './components/Main_Seccion3/Main_Seccion3';
+import { Main_Seccion4 } from './components/Main_Seccion4/Main_Seccion4';
 
 
 
@@ -10,6 +14,10 @@ function App() {
   return (
     <>
       <Header text="Learn  about  us  through  this  video"/>
+      <Main_Seccion1/>
+      <Main_Seccion2/>
+      <Main_Seccion3/>
+      <Main_Seccion4/>
     </>
   )
 }
