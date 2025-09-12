@@ -4,13 +4,13 @@ import './Main_Seccion5.css'
 
 const Main_Seccion5 = () => {
     return (
-        <div className='h-screen bg-[#f8f4e8] p-10  flex flex-col gap-5'>
+        <div className='h-140 bg-[#f8f4e8] p-10  flex flex-col gap-5'>
                 <div className='flex flex-row items-center max-w-5xl mx-auto bg-white h-70 rounded-l-full '>
                     <div className="relative ml-10 transform -translate-x-1/9  mt-26  ">
                             
                             <div className="relative w-96 h-96 bg-[#fed65c] rounded-b-full overflow-hidden " >
                                 <div className="absolute top-0 left-0 bg-[#00715c] text-white px-4 py-6 rounded-b-full estrella">⭐ 5.0</div>
-                                <img src="img/Ceo.jpg" alt="About Us"className="w-full h-full object-cover"/>
+                                <img src="img/ceo.jpg" alt="About Us"className="w-full h-full object-cover"/>
                             </div>
                             
                     </div>

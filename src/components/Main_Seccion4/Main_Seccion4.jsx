@@ -44,12 +44,12 @@ const Main_Seccion4= () => {
 
           {/* Miembro 3 */}
           <div className="flex flex-col items-center text-center fundadores">
-            <div className="relative w-48 h-48">
+            <div className="relative w-55 h-55">
               <div className="absolute inset-0 bg-yellow-300 rounded-full -z-10 -bottom-2"></div>
               <img
-                src="https://randomuser.me/api/portraits/women/68.jpg"
+                src="img/colo.png"
                 alt="Serena Mei"
-                className="w-40 h-40 rounded-full object-cover mx-auto relative z-10 border-4 border-white hover:scale-110 transition 
+                className="w-50 h-50 rounded-full object-cover mx-auto relative z-10  hover:scale-110 transition 
                                         duration-700 ease-in-out transform shadox-gray"
               />
             </div>
@@ -59,12 +59,12 @@ const Main_Seccion4= () => {
 
           {/* Miembro 4 */}
           <div className="flex flex-col items-center text-center fundadores">
-            <div className="relative w-48 h-48">
+            <div className="relative w-55 h-55">
               <div className="absolute inset-0 bg-green-600 rounded-full -z-10 -bottom-2"></div>
               <img
-                src="https://randomuser.me/api/portraits/men/66.jpg"
+                src="img/ferpa.png"
                 alt="Abdel Latif"
-                className="w-40 h-40 rounded-full object-cover mx-auto relative z-10 border-4 border-white hover:scale-110 transition 
+                className="w-50 h-50 rounded-full object-cover mx-auto relative z-10 hover:scale-110 transition 
                                         duration-700 ease-in-out transform shadox-gray"
               />
             </div>

@@ -16,11 +16,11 @@ const Header = ({text}) => {
                 <p className='texto mt-5 mr-24 text-gray-500'>We've spent the last <span className='font-semibold'>5 years </span> helping over <span className='font-semibold'>25,00000 </span>
                             <hr className='border-none' />teams just like yourself create and sustain 
                             <hr className='border-none' />successful online support.</p>
-            <div className='flex items-center gap-5 mt-5 w-113'>
-                <a href="" className='bg-[#00725c] border-2 border-[#34726a] text-white font-bold py-3 rounded-7 px-8 mr-5 hover:scale-105 shadow-[-6px_6px_0px_#f0e3c7] transition 
+            <div className='flex items-center gap-5 mt-5 w-130'>
+                <a href="" className='bg-[#00725c] border-2 border-[#34726a] text-white font-bold py-3 rounded-7 px-8 ml-10 hover:scale-105 shadow-[-6px_6px_0px_#f0e3c7] transition 
                 duration-700 ease-in-out transform'>Donate Now</a>
 
-                <div><img src=""alt="" className='bg-[#f8f4e8]' /></div>
+                <div><img src="img/flecha_transparente.png"alt="" className='h-20' /></div>
                 
                 <div className="spinning-text-wrapper ">
                     <div className="spinning-text">
@@ -35,7 +35,7 @@ const Header = ({text}) => {
                         
                     
                     </div>
-                    <a href="" >
+                    <a href="" className=''>
                         <i class="bi bi-play-fill ml-1 text-2xl"></i>
                     </a>
                 </div>
