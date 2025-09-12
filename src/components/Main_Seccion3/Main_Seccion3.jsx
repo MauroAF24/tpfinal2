@@ -30,7 +30,8 @@ const Main_Seccion3 = () => {
                     </div>
             </div>
         
-        
+                  <hr className='border-1 rounded-full flex justify-content mx-auto text-gray-200 mt-30' />
+
         
         </div>
     );
