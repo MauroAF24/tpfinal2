@@ -9,6 +9,7 @@ import { Main_Seccion4 } from './components/Main_Seccion4/Main_Seccion4';
 import { Main_Seccion5 } from './components/Main_Seccion5/Main_Seccion5';
 import { Main_Seccion6 } from './components/Main_Seccion6/Main_Seccion6';
 import { Main_Seccion7 } from './components/Main_Seccion7/Main_Seccion7';
+import { Footer } from './components/Footer/Footer';
 
 
 
@@ -24,7 +25,7 @@ function App() {
       <Main_Seccion5/>
       <Main_Seccion6/>
       <Main_Seccion7/>
-
+      <Footer/>
     </>
   )
 }

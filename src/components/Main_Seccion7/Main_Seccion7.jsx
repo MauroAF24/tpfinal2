@@ -4,7 +4,7 @@ import './Main_Seccion7.css'
 
 const Main_Seccion7 = () => {
     return (
-        <div className='h-screen bg-[#f8f4e8] flex flex-row justify-around  transform -translate-y-60 '>
+        <div className='h-55 bg-[#f8f4e8] flex flex-row justify-around '>
             <div className='flex flex-col gap-10  '>
                 <h4 className='text-2xl font-bold'>Newsletter</h4>
                 <p className='estrella'>Subscribe to our newsletter to get more informations</p>
@@ -48,8 +48,8 @@ const Main_Seccion7 = () => {
                 </div>
             </div>    
 
-
-        </div>
+        
+    </div>
     
 
 

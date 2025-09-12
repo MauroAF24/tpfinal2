@@ -5,7 +5,7 @@ import './Main_Seccion6.css'
 
 const Main_Seccion6 = () => {
     return (
-        <div className='h-screen bg-[#f8f4e8]'>
+        <div className='h-120 bg-[#f8f4e8]'>
             <div className='h-80 w-full mb-30 bg-[#00715c] flex flex-row justify-center items-center gap-40 text-white bg-lineas'>
                 <div className='mr-20'>
                     <h3 className='text-7xl font-bold'>Let's Help Other With <br />
